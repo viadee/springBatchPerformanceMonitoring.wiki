@@ -10,4 +10,4 @@ It does not. Exception handling in the logging code is implemented defensivly - 
 # How much performance does all this cost, compared to a non-instrumented batch run?
 It depends on the structure of your job. Generally speaking the additional code will slow down the job a bit, but:
 1. All costly operations are asynchronous.
-2. This is a development tool.
+2. This is a development tool. Its effect is deterministic, so you can evaluate job performance over different versions on the same machine. But you can't easily compare measurements from a developer machine and a production machine anyway - regardless of the tooling.
